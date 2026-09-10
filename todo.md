@@ -23,33 +23,32 @@ Twin Delayed Deep Deterministic Policy Gradient
 Proximal Policy Optimization (PPO) [2]
 TD3 + Behavior Cloning (TD3 BC) 
 thumb: YES
-https://github.com/Kallemakela/TD3_BC
+https://github.com/kalomak/TD3_BC
 
 Mixup implementation and visualization
 thumb: YES
-https://github.com/Kallemakela/mixup
+https://github.com/kalomak/mixup
 
 SharedDepthwiseConv
 Depthwise Convolution layer that applies the same filters independently to all channels.
 thumb: NO
-https://github.com/Kallemakela/shared-weight-cnn/
+https://github.com/kalomak/shared-weight-cnn/
 
 University course recommendation system prototype
 thumb: NO
-https://kallemakela.github.io/CourseRS/
+https://kalomak.github.io/CourseRS/
 
 Suika game RL agent
 thumb: YES
-https://github.com/Kallemakela/suika
+https://github.com/kalomak/suika
 
 Domo analytics
 Predict when you are going to get an offer from AYY
-https://github.com/Kallemakela/domo_analytics
+https://github.com/kalomak/domo_analytics
 
 ## Not ready but good projects
 
-Kallemakela/modular-distillation
+kalomak/modular-distillation
 - the actual method has not been implemented but a lot of practical stuff and baselines done
-https://github.com/Kallemakela/modular-distillation
-
+https://github.com/kalomak/modular-distillation
 

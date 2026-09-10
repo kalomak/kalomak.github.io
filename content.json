@@ -31,7 +31,7 @@
     },
     {
       "title": "Diffusion Planning",
-      "url": "https://github.com/Kallemakela/diffusion-planning/blob/main/Diffusion-planning-for-grounded-language-learning.pdf",
+      "url": "https://github.com/kalomak/diffusion-planning/blob/main/Diffusion-planning-for-grounded-language-learning.pdf",
       "description": "Using diffusion models to create plans in RL grid-world environments given the initial state and a natural language instruction, such as 'move the ball to the circle'. Diffusion is much faster than decision-transformers since it's not autoregressive, with slightly worse performance.",
       "thumbnail": "thumbnails/diffusion-planning.png",
       "tags": ["project", "RL", "ML", "python"]
@@ -76,27 +76,27 @@
     },
     {
       "title": "fastfnirs",
-      "url": "https://github.com/Kallemakela/fastfnirs",
+      "url": "https://github.com/kalomak/fastfnirs",
       "description": "Very high-level package for parsing, preprocessing, visualizing and classifying fNIRS data.",
       "thumbnail": "thumbnails/fastfnirs.png",
       "tags": ["mini-project", "neuroimaging", "python"]
     },
     {
       "title": "Perception loss VAE",
-      "url": "https://github.com/Kallemakela/vae_img/tree/perception-loss",
+      "url": "https://github.com/kalomak/vae_img/tree/perception-loss",
       "description": "Large scale image VAE with reconstruction and perception loss.",
       "tags": ["mini-project", "ML", "python"]
     },
     {
       "title": "Causal Reasoning in Reinforcement Learning",
-      "url": "https://github.com/Kallemakela/causal-rl",
+      "url": "https://github.com/kalomak/causal-rl",
       "description": "B.Sc. thesis project on using causal reasoning to improve reinforcement learning methods. Mostly theoretical work on multi-armed bandits.",
       "thumbnail": "thumbnails/causal-rl.png",
       "tags": ["project", "RL", "ML"]
     },
     {
       "title": "More Informative Group Relative Advantage Losses",
-      "url": "https://github.com/Kallemakela/grpo",
+      "url": "https://github.com/kalomak/grpo",
       "description": "Research on improving Group Relative Policy Optimization (GRPO) by extracting more value from the reward distribution across multiple policy runs. Experiments compare performance to GRPO and PPO in simple environments, showing promising proof-of-concept results.",
       "tags": ["mini-project", "RL", "python"]
     },
@@ -109,204 +109,204 @@
     },
     {
       "title": "Suika Game RL Agent",
-      "url": "https://github.com/Kallemakela/suika",
+      "url": "https://github.com/kalomak/suika",
       "description": "Reinforcement learning agent that learns to play Suika Game.",
       "thumbnail": "thumbnails/suika.mp4",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "GNN Sudoku solver",
-      "url": "https://github.com/Kallemakela/gnn-sudoku",
+      "url": "https://github.com/kalomak/gnn-sudoku",
       "description": "A Sudoku solver implemented using a Graph Neural Network based on Recurrent Relational Networks (Palm et al., 2018).",
       "thumbnail": "thumbnails/gnn-sudoku.png",
       "tags": ["mini-project", "ML", "python"]
     },
     {
       "title": "Recurrent Visual Attention",
-      "url": "https://github.com/Kallemakela/recurrent-visual-attention",
+      "url": "https://github.com/kalomak/recurrent-visual-attention",
       "description": "Modified recurrent visual attention model using scattered MNIST, multiple patches at different resolutions, PyTorch Lightning, and a decaying exploration reward for diverse glimpses.",
       "thumbnail": "thumbnails/recurrent-visal-attention.png",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "unogs",
-      "url": "https://github.com/Kallemakela/unogs",
+      "url": "https://github.com/kalomak/unogs",
       "description": "Browser extension for unogs.com that adds watched titles tracking and watchlist functionality",
       "thumbnail": "thumbnails/unogs.mp4",
       "tags": ["mini-project", "javascript", "browser-extension"]
     },
     {
       "title": "jopvim",
-      "url": "https://github.com/kallemakela/jopvim",
+      "url": "https://github.com/kalomak/jopvim",
       "description": "Joplin plugin for nvim with basic CRUD operations + automatic quick-note categorization and tagging via ollama text embedding + KNN.",
       "thumbnail": "thumbnails/jopvim.mp4",
       "tags": ["mini-project", "lua"]
     },
     {
       "title": "Joplin Text Server",
-      "url": "https://github.com/Kallemakela/joplin-text-server/",
+      "url": "https://github.com/kalomak/joplin-text-server/",
       "description": "A Flask-based REST API server for intelligent note classification and similarity search in Joplin. Uses ollama embeddings and a KNN to automatically categorize notes and find similar content.",
       "tags": ["mini-project", "python"]
     },
     {
       "title": "SharedDepthwiseConv",
-      "url": "https://github.com/Kallemakela/shared-weight-cnn/",
+      "url": "https://github.com/kalomak/shared-weight-cnn/",
       "description": "Depthwise convolution layer that applies the same filters independently to all channels.",
       "tags": ["mini-project", "ML", "python"]
     },
     {
       "title": "Nested Cross-Val-Test for Scikit-learn & PyTorch Lightning",
-      "url": "https://github.com/Kallemakela/nestedCVT",
+      "url": "https://github.com/kalomak/nestedCVT",
       "description": "Performs nested cross-val-test evaluation for any Scikit-learn or PyTorch Lightning model.",
       "thumbnail": "thumbnails/nested-cvt.jpg",
       "tags": ["mini-project", "python", "ML"]
     },
     {
       "title": "subsampling_significance_tests",
-      "url": "https://github.com/Kallemakela/subsampling_significance_tests",
+      "url": "https://github.com/kalomak/subsampling_significance_tests",
       "description": "Implementation and analysis of statistical tests for comparing the performance of machine learning models using resampling methods, such as repeated cross-validation.",
       "thumbnail": "thumbnails/subsampling-tests.png",
       "tags": ["mini-project", "ML", "python", "stats"]
     },
     {
       "title": "Custom CV",
-      "url": "https://github.com/Kallemakela/customCV",
+      "url": "https://github.com/kalomak/customCV",
       "description": "Additional cross-validation iterators for scikit-learn. Useful for group CV that require a lot of folds and repetitions due to high variance in validation and test scores (usually due to small dataset size).",
       "tags": ["mini-project", "python", "ML"]
     },
     {
       "title": "SKUtils",
-      "url": "https://github.com/Kallemakela/SKUtils",
+      "url": "https://github.com/kalomak/SKUtils",
       "description": "Additional scikit-learn utilities. Includes e.g. StandardScalerND, which extends scikit-learn StandardScaler to work on multi-dimensional data, enabling easy DL model integration with scikit-learn Pipeline.",
       "tags": ["mini-project", "python", "ML"]
     },
     {
       "title": "GridSearchEpoch",
-      "url": "https://github.com/Kallemakela/GridSearchEpoch",
+      "url": "https://github.com/kalomak/GridSearchEpoch",
       "description": "GridSearchEpochCV works like scikit-learn GridSearchCV but treats epoch as an implicit hyperparameter, so epoch selection is optimized during grid search without refitting for each epoch value.",
       "thumbnail": "thumbnails/moons_cv_scores.png",
       "tags": ["mini-project", "python", "ML"]
     },
     {
       "title": "MTS to MP4 Converter",
-      "url": "https://github.com/Kallemakela/MTS2MP4",
+      "url": "https://github.com/kalomak/MTS2MP4",
       "description": "Automatic bulk MTS to MP4 Converter.",
       "tags": ["mini-project", "shell"]
     },
     {
       "title": "Ensembling from CV folds",
-      "url": "https://github.com/Kallemakela/Ensembling-from-CV-folds",
+      "url": "https://github.com/kalomak/Ensembling-from-CV-folds",
       "description": "Instead of refitting on entire train set after cross-validation, we use the already fitted models as an ensemble for test time prediction.",
       "tags": ["mini-project", "python", "ML"]
     },
     {
       "title": "Multi-output Training",
-      "url": "https://github.com/Kallemakela/multi_output_training",
+      "url": "https://github.com/kalomak/multi_output_training",
       "description": "Generate multiple unique outputs per sample via dropout, compute loss for each, and average. Tests whether this is more sample-efficient than standard single-output training.",
       "tags": ["mini-project", "ML", "python"]
     },
     {
       "title": "Mixup Implementation and Visualization",
-      "url": "https://github.com/Kallemakela/mixup",
+      "url": "https://github.com/kalomak/mixup",
       "description": "Implementation and visualization of the Mixup data augmentation technique.",
       "thumbnail": "thumbnails/mixup.png",
       "tags": ["mini-project", "ML", "python"]
     },
     {
       "title": "Contrastive learning embedding classification experiment",
-      "url": "https://github.com/Kallemakela/mnist_contrastive",
+      "url": "https://github.com/kalomak/mnist_contrastive",
       "description": "A contrastive learning experiment using triplet loss to learn embeddings from MNIST data, t-SNE visualization and embedding classification with classic ML methods.",
       "thumbnail": "thumbnails/mnist-contrastive.png",
       "tags": ["mini-project", "python", "ML"]
     },
     {
       "title": "REINFORCE vs PPO from Scratch",
-      "url": "https://github.com/Kallemakela/REINFORCE_vs_PPO_from_scratch",
+      "url": "https://github.com/kalomak/REINFORCE_vs_PPO_from_scratch",
       "description": "PPO and REINFORCE implementations without RL libraries.",
       "thumbnail": "thumbnails/reinforce-vs-ppo-scratch.png",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "TD3, PPO, and TD3+BC from Scratch",
-      "url": "https://github.com/Kallemakela/TD3_BC",
+      "url": "https://github.com/kalomak/TD3_BC",
       "description": "Implementations of Twin Delayed Deep Deterministic Policy Gradient (TD3), Proximal Policy Optimization (PPO), and TD3 with Behavior Cloning (TD3+BC).",
       "thumbnail": "thumbnails/td3bc.png",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "Iterative Behaviour Cloning",
-      "url": "https://github.com/Kallemakela/iterative_BC",
+      "url": "https://github.com/kalomak/iterative_BC",
       "description": "Collect data, filter rollouts based on a condition, train a model on the filtered data, repeat. Funny baseline method for RL experiments that works surprisingly well.",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "Behavioral Cloning Experiments",
-      "url": "https://github.com/Kallemakela/behaviour_cloning",
+      "url": "https://github.com/kalomak/behaviour_cloning",
       "description": "Compares pure behavioral cloning (BC), behavioral cloning with critic pretraining (CAC), and PPO baseline on the CarRacing-v3 environment. Includes class activation maps and ablations on frame stacking.",
       "thumbnail": "thumbnails/bc.png",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "Conservative Q-Learning (CQL)",
-      "url": "https://github.com/Kallemakela/cql",
+      "url": "https://github.com/kalomak/cql",
       "description": "Experiments testing how network parameters and state-visit frequency affect conservative Q-values.",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "Visualizing RL Loss Functions",
-      "url": "https://github.com/Kallemakela/RL_loss_viz",
+      "url": "https://github.com/kalomak/RL_loss_viz",
       "description": "Building visual intuition for complex RL loss functions, e.g. PPO with many variables and clipping.",
       "thumbnail": "thumbnails/viz-rl-losses.png",
       "tags": ["mini-project", "RL", "ML", "python"]
     },
     {
       "title": "Mobile PDF Reflow Viewer",
-      "url": "https://github.com/Kallemakela/mobpdf",
+      "url": "https://github.com/kalomak/mobpdf",
       "description": "Simple pdf reflow tool for reading PDFs on mobile without acrobat reader.",
       "tags": ["mini-project", "javascript"]
     },
     {
       "title": "Subsampling CIs",
-      "url": "https://github.com/Kallemakela/subsampling-CIs",
+      "url": "https://github.com/kalomak/subsampling-CIs",
       "description": "Research on subsampling bootstrap methods for constructing confidence intervals, comparing standard bootstrap with subsampling and MOON (M-out-of-N) bootstrap. Also testing a bias correction method for subsampling.",
       "thumbnail": "thumbnails/subsampling-cis.png",
       "tags": ["mini-project", "python", "ML", "stats"]
     },
     {
       "title": "Classification Bad Examples",
-      "url": "https://github.com/Kallemakela/classification_bad_examples",
+      "url": "https://github.com/kalomak/classification_bad_examples",
       "description": "Shows how small datasets + noisy data + LOO-CV can lead to unexpected information leakage even with valid train-test splits.",
       "tags": ["mini-project", "python", "ML"]
     },
     {
       "title": "Kullback-Leibler Divergence Visualization",
-      "url": "https://github.com/Kallemakela/KL_divergence_viz",
+      "url": "https://github.com/kalomak/KL_divergence_viz",
       "description": "Kullback-Leibler Divergence visualization with how much each point contributes to the divergence.",
       "thumbnail": "thumbnails/viz-kl.png",
       "tags": ["mini-project", "ML", "python"]
     },
     {
       "title": "Finnish Scrabble Helper",
-      "url": "https://github.com/Kallemakela/scrabble",
+      "url": "https://github.com/kalomak/scrabble",
       "description": "Finds valid Finnish scrabble words for a given set of letters and jokers.",
       "tags": ["mini-project", "python"]
     },
     {
       "title": "Scrabble Timer",
-      "url": "https://kallemakela.github.io/time-scrabble/",
+      "url": "https://kalomak.github.io/time-scrabble/",
       "description": "Chess-clock-style timer for scrabble where taking longer reduces your points.",
       "tags": ["mini-project", "javascript"]
     },
     {
       "title": "convert_pandas_html",
-      "url": "https://github.com/Kallemakela/convert_pandas_html",
+      "url": "https://github.com/kalomak/convert_pandas_html",
       "description": "Preserve pandas styling like colors when exporting to HTML. Works with LaTeX tables.",
       "thumbnail": "thumbnails/convert-pandas-html.png",
       "tags": ["mini-project", "python"]
     },
     {
       "title": "Bayesian 3-Point Field Goal Analysis",
-      "url": "https://github.com/Kallemakela/bayesian-3pt-field-goal/blob/main/BDA_Project_Final.pdf",
+      "url": "https://github.com/kalomak/bayesian-3pt-field-goal/blob/main/BDA_Project_Final.pdf",
       "description": "Predicting how the percentage of 3-point field goals out of all attempted field goals affects total points scored in an NBA game, using Stan: Software for Bayesian Data Analysis.",
       "thumbnail": "thumbnails/bayesian-3pfg.png",
       "tags": ["mini-project", "R", "stats"]
@@ -319,20 +319,20 @@
     },
     {
       "title": "Evo-Cars",
-      "url": "https://github.com/Kallemakela/Evo-Cars",
+      "url": "https://github.com/kalomak/Evo-Cars",
       "description": "Cars learn to drive to a destination using an evolutionary algorithm.",
       "thumbnail": "thumbnails/Evo-Cars.png",
       "tags": ["mini-project", "javascript"]
     },
     {
       "title": "University Course Recommendation System",
-      "url": "https://kallemakela.github.io/CourseRS/",
+      "url": "https://kalomak.github.io/CourseRS/",
       "description": "Prototype course recommendation system for university students.",
       "tags": ["mini-project", "javascript"]
     },
     {
       "title": "Domo Analytics",
-      "url": "https://github.com/Kallemakela/domo_analytics",
+      "url": "https://github.com/kalomak/domo_analytics",
       "description": "Predicts when you will receive a housing offer from AYY based on queue data.",
       "tags": ["mini-project", "python"]
     }

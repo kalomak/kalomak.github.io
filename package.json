@@ -1,5 +1,5 @@
 {
-  "name": "kallemakela.github.io",
+  "name": "kalomak.github.io",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Kallemakela/kallemakela.github.io.git"
+    "url": "git+https://github.com/kalomak/kalomak.github.io.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/Kallemakela/kallemakela.github.io/issues"
+    "url": "https://github.com/kalomak/kalomak.github.io/issues"
   },
-  "homepage": "https://github.com/Kallemakela/kallemakela.github.io#readme",
+  "homepage": "https://github.com/kalomak/kalomak.github.io#readme",
   "devDependencies": {
     "live-server": "^1.2.2"
   }
