@@ -1,340 +1,664 @@
 {
-  "bio": {
-    "name": "Kalle Mäkelä",
-    "description": "I'm a Ph.D. student building machine learning systems that decode brain activity from fNIRS signals. My work bridges signal processing, neural networks, and brain-computer interfaces, with a side hobby of making code that is actually usable by others."
-  },
-  "items": [
-    {
-      "title": "NEMO: A Database for Emotion Analysis Using Functional Near-Infrared Spectroscopy",
-      "url": "https://doi.org/10.1109/TAFFC.2023.3315971",
-      "subtitle": "IEEE Transactions on Affective Computing | 2024 | Journal article",
-      "description": ["Michiel Spapé, Kalle Mäkelä, Tuukka Ruotsalo"],
-      "tags": ["paper", "neuroimaging", "ML", "python"],
-      "thumbnail": "thumbnails/nemo.png",
-      "links": {
-        "GitHub": "https://github.com/Cognitive-Computing-Group/NEMO"
-      }
+    "bio": {
+        "name": "Kalle Mäkelä",
+        "description": "Machine Learning -- Neuroimaging -- Open Science -- Over-engineering"
     },
-    {
-      "title": "mne-bids PR #1466",
-      "url": "https://github.com/mne-tools/mne-bids/pull/1466",
-      "description": "Handle channel name mismatches between raw data and BIDS channels.tsv",
-      "tags": ["contribution", "neuroimaging", "ML", "python"]
-    },
-    {
-      "title": "Machine Learning Approaches to fNIRS-Based Emotion Recognition",
-      "url": "https://aaltodoc.aalto.fi/items/ec4ea4a7-da75-4651-bfa7-7637c8ee2183",
-      "subtitle": "M.Sc. thesis",
-      "description": "Compares deep learning and classical ML for fNIRS-based emotion recognition, with thorough cross-validation and hyperparameter selection for noisy low-signal data. Supervisor: Stephane Deny. Advisor: Tuukka Ruotsalo.",
-      "thumbnail": "thumbnails/msc-thesis.png",
-      "tags": ["project", "neuroimaging", "ML", "python"]
-    },
-    {
-      "title": "Diffusion Planning",
-      "url": "https://github.com/kalomak/diffusion-planning/blob/main/Diffusion-planning-for-grounded-language-learning.pdf",
-      "description": "Using diffusion models to create plans in RL grid-world environments given the initial state and a natural language instruction, such as 'move the ball to the circle'. Diffusion is much faster than decision-transformers since it's not autoregressive, with slightly worse performance.",
-      "thumbnail": "thumbnails/diffusion-planning.png",
-      "tags": ["project", "RL", "ML", "python"]
-    },
-    {
-      "title": "Crowdsourcing Affective Annotations Via fNIRS-BCI",
-      "url": "https://doi.org/10.1109/TAFFC.2023.3273916",
-      "subtitle": "IEEE Transactions on Affective Computing | 2024-01 | Journal article",
-      "description": ["Tuukka Ruotsalo, Kalle Mäkelä, Michiel Spapé"],
-      "tags": ["paper", "neuroimaging", "ML", "python"],
-      "thumbnail": "thumbnails/crowdsourcing.png"
-    },
-    {
-      "title": "Joplin PR #13675, PR #14363",
-      "url": "https://github.com/laurent22/joplin/pull/13675",
-      "description": "Make mobile editor remember editing mode between sessions. Most of the changes are in the first PR, second PR has squahed first PR commits and added minor improvements.",
-      "links": {
-        "PR#13675": "https://github.com/laurent22/joplin/pull/13675",
-        "PR#14363": "https://github.com/laurent22/joplin/pull/14363"
-      },
-      "tags": ["contribution", "javascript", "react", "react-native"]
-    },
-    {
-      "title": "Affective Relevance: Inferring Emotional Responses via fNIRS Neuroimaging",
-      "url": "https://doi.org/10.1145/3539618.3591946",
-      "subtitle": "2023-07-19 | Conference paper",
-      "description": [
-        "Tuukka Ruotsalo, Kalle Mäkelä, Michiel M. Spapé, Luis A. Leiva"
-      ],
-      "thumbnail": "thumbnails/affective-relevance.png",
-      "tags": ["paper", "neuroimaging", "ML", "python"]
-    },
-    {
-      "title": "Feeling Positive? Predicting Emotional Image Similarity from Brain Signals",
-      "url": "https://doi.org/10.1145/3581783.3613442",
-      "subtitle": "2023-10-26 | Conference paper",
-      "description": [
-        "Tuukka Ruotsalo, Kalle Mäkelä, Michiel M. Spapé, Luis A. Leiva"
-      ],
-      "thumbnail": "thumbnails/feeling-positive.png",
-      "tags": ["paper", "neuroimaging", "ML", "python"]
-    },
-    {
-      "title": "fastfnirs",
-      "url": "https://github.com/kalomak/fastfnirs",
-      "description": "Very high-level package for parsing, preprocessing, visualizing and classifying fNIRS data.",
-      "thumbnail": "thumbnails/fastfnirs.png",
-      "tags": ["mini-project", "neuroimaging", "python"]
-    },
-    {
-      "title": "Perception loss VAE",
-      "url": "https://github.com/kalomak/vae_img/tree/perception-loss",
-      "description": "Large scale image VAE with reconstruction and perception loss.",
-      "tags": ["mini-project", "ML", "python"]
-    },
-    {
-      "title": "Causal Reasoning in Reinforcement Learning",
-      "url": "https://github.com/kalomak/causal-rl",
-      "description": "B.Sc. thesis project on using causal reasoning to improve reinforcement learning methods. Mostly theoretical work on multi-armed bandits.",
-      "thumbnail": "thumbnails/causal-rl.png",
-      "tags": ["project", "RL", "ML"]
-    },
-    {
-      "title": "More Informative Group Relative Advantage Losses",
-      "url": "https://github.com/kalomak/grpo",
-      "description": "Research on improving Group Relative Policy Optimization (GRPO) by extracting more value from the reward distribution across multiple policy runs. Experiments compare performance to GRPO and PPO in simple environments, showing promising proof-of-concept results.",
-      "tags": ["mini-project", "RL", "python"]
-    },
-    {
-      "title": "Feedbacker-Forum",
-      "url": "https://github.com/ktk-2005/Feedbacker-Forum",
-      "description": "Feedbacker-Forum deploys (almost) any web application via docker, while injecting an interactive interface on top of the application for collecting feedback from designers. Support selecting DOM elements, creating quizzes, fast css modifications etc.",
-      "thumbnail": "thumbnails/feedbacker-forum.png",
-      "tags": ["project", "javascript"]
-    },
-    {
-      "title": "Suika Game RL Agent",
-      "url": "https://github.com/kalomak/suika",
-      "description": "Reinforcement learning agent that learns to play Suika Game.",
-      "thumbnail": "thumbnails/suika.mp4",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "GNN Sudoku solver",
-      "url": "https://github.com/kalomak/gnn-sudoku",
-      "description": "A Sudoku solver implemented using a Graph Neural Network based on Recurrent Relational Networks (Palm et al., 2018).",
-      "thumbnail": "thumbnails/gnn-sudoku.png",
-      "tags": ["mini-project", "ML", "python"]
-    },
-    {
-      "title": "Recurrent Visual Attention",
-      "url": "https://github.com/kalomak/recurrent-visual-attention",
-      "description": "Modified recurrent visual attention model using scattered MNIST, multiple patches at different resolutions, PyTorch Lightning, and a decaying exploration reward for diverse glimpses.",
-      "thumbnail": "thumbnails/recurrent-visal-attention.png",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "unogs",
-      "url": "https://github.com/kalomak/unogs",
-      "description": "Browser extension for unogs.com that adds watched titles tracking and watchlist functionality",
-      "thumbnail": "thumbnails/unogs.mp4",
-      "tags": ["mini-project", "javascript", "browser-extension"]
-    },
-    {
-      "title": "jopvim",
-      "url": "https://github.com/kalomak/jopvim",
-      "description": "Joplin plugin for nvim with basic CRUD operations + automatic quick-note categorization and tagging via ollama text embedding + KNN.",
-      "thumbnail": "thumbnails/jopvim.mp4",
-      "tags": ["mini-project", "lua"]
-    },
-    {
-      "title": "Joplin Text Server",
-      "url": "https://github.com/kalomak/joplin-text-server/",
-      "description": "A Flask-based REST API server for intelligent note classification and similarity search in Joplin. Uses ollama embeddings and a KNN to automatically categorize notes and find similar content.",
-      "tags": ["mini-project", "python"]
-    },
-    {
-      "title": "SharedDepthwiseConv",
-      "url": "https://github.com/kalomak/shared-weight-cnn/",
-      "description": "Depthwise convolution layer that applies the same filters independently to all channels.",
-      "tags": ["mini-project", "ML", "python"]
-    },
-    {
-      "title": "Nested Cross-Val-Test for Scikit-learn & PyTorch Lightning",
-      "url": "https://github.com/kalomak/nestedCVT",
-      "description": "Performs nested cross-val-test evaluation for any Scikit-learn or PyTorch Lightning model.",
-      "thumbnail": "thumbnails/nested-cvt.jpg",
-      "tags": ["mini-project", "python", "ML"]
-    },
-    {
-      "title": "subsampling_significance_tests",
-      "url": "https://github.com/kalomak/subsampling_significance_tests",
-      "description": "Implementation and analysis of statistical tests for comparing the performance of machine learning models using resampling methods, such as repeated cross-validation.",
-      "thumbnail": "thumbnails/subsampling-tests.png",
-      "tags": ["mini-project", "ML", "python", "stats"]
-    },
-    {
-      "title": "Custom CV",
-      "url": "https://github.com/kalomak/customCV",
-      "description": "Additional cross-validation iterators for scikit-learn. Useful for group CV that require a lot of folds and repetitions due to high variance in validation and test scores (usually due to small dataset size).",
-      "tags": ["mini-project", "python", "ML"]
-    },
-    {
-      "title": "SKUtils",
-      "url": "https://github.com/kalomak/SKUtils",
-      "description": "Additional scikit-learn utilities. Includes e.g. StandardScalerND, which extends scikit-learn StandardScaler to work on multi-dimensional data, enabling easy DL model integration with scikit-learn Pipeline.",
-      "tags": ["mini-project", "python", "ML"]
-    },
-    {
-      "title": "GridSearchEpoch",
-      "url": "https://github.com/kalomak/GridSearchEpoch",
-      "description": "GridSearchEpochCV works like scikit-learn GridSearchCV but treats epoch as an implicit hyperparameter, so epoch selection is optimized during grid search without refitting for each epoch value.",
-      "thumbnail": "thumbnails/moons_cv_scores.png",
-      "tags": ["mini-project", "python", "ML"]
-    },
-    {
-      "title": "MTS to MP4 Converter",
-      "url": "https://github.com/kalomak/MTS2MP4",
-      "description": "Automatic bulk MTS to MP4 Converter.",
-      "tags": ["mini-project", "shell"]
-    },
-    {
-      "title": "Ensembling from CV folds",
-      "url": "https://github.com/kalomak/Ensembling-from-CV-folds",
-      "description": "Instead of refitting on entire train set after cross-validation, we use the already fitted models as an ensemble for test time prediction.",
-      "tags": ["mini-project", "python", "ML"]
-    },
-    {
-      "title": "Multi-output Training",
-      "url": "https://github.com/kalomak/multi_output_training",
-      "description": "Generate multiple unique outputs per sample via dropout, compute loss for each, and average. Tests whether this is more sample-efficient than standard single-output training.",
-      "tags": ["mini-project", "ML", "python"]
-    },
-    {
-      "title": "Mixup Implementation and Visualization",
-      "url": "https://github.com/kalomak/mixup",
-      "description": "Implementation and visualization of the Mixup data augmentation technique.",
-      "thumbnail": "thumbnails/mixup.png",
-      "tags": ["mini-project", "ML", "python"]
-    },
-    {
-      "title": "Contrastive learning embedding classification experiment",
-      "url": "https://github.com/kalomak/mnist_contrastive",
-      "description": "A contrastive learning experiment using triplet loss to learn embeddings from MNIST data, t-SNE visualization and embedding classification with classic ML methods.",
-      "thumbnail": "thumbnails/mnist-contrastive.png",
-      "tags": ["mini-project", "python", "ML"]
-    },
-    {
-      "title": "REINFORCE vs PPO from Scratch",
-      "url": "https://github.com/kalomak/REINFORCE_vs_PPO_from_scratch",
-      "description": "PPO and REINFORCE implementations without RL libraries.",
-      "thumbnail": "thumbnails/reinforce-vs-ppo-scratch.png",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "TD3, PPO, and TD3+BC from Scratch",
-      "url": "https://github.com/kalomak/TD3_BC",
-      "description": "Implementations of Twin Delayed Deep Deterministic Policy Gradient (TD3), Proximal Policy Optimization (PPO), and TD3 with Behavior Cloning (TD3+BC).",
-      "thumbnail": "thumbnails/td3bc.png",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "Iterative Behaviour Cloning",
-      "url": "https://github.com/kalomak/iterative_BC",
-      "description": "Collect data, filter rollouts based on a condition, train a model on the filtered data, repeat. Funny baseline method for RL experiments that works surprisingly well.",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "Behavioral Cloning Experiments",
-      "url": "https://github.com/kalomak/behaviour_cloning",
-      "description": "Compares pure behavioral cloning (BC), behavioral cloning with critic pretraining (CAC), and PPO baseline on the CarRacing-v3 environment. Includes class activation maps and ablations on frame stacking.",
-      "thumbnail": "thumbnails/bc.png",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "Conservative Q-Learning (CQL)",
-      "url": "https://github.com/kalomak/cql",
-      "description": "Experiments testing how network parameters and state-visit frequency affect conservative Q-values.",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "Visualizing RL Loss Functions",
-      "url": "https://github.com/kalomak/RL_loss_viz",
-      "description": "Building visual intuition for complex RL loss functions, e.g. PPO with many variables and clipping.",
-      "thumbnail": "thumbnails/viz-rl-losses.png",
-      "tags": ["mini-project", "RL", "ML", "python"]
-    },
-    {
-      "title": "Mobile PDF Reflow Viewer",
-      "url": "https://github.com/kalomak/mobpdf",
-      "description": "Simple pdf reflow tool for reading PDFs on mobile without acrobat reader.",
-      "tags": ["mini-project", "javascript"]
-    },
-    {
-      "title": "Subsampling CIs",
-      "url": "https://github.com/kalomak/subsampling-CIs",
-      "description": "Research on subsampling bootstrap methods for constructing confidence intervals, comparing standard bootstrap with subsampling and MOON (M-out-of-N) bootstrap. Also testing a bias correction method for subsampling.",
-      "thumbnail": "thumbnails/subsampling-cis.png",
-      "tags": ["mini-project", "python", "ML", "stats"]
-    },
-    {
-      "title": "Classification Bad Examples",
-      "url": "https://github.com/kalomak/classification_bad_examples",
-      "description": "Shows how small datasets + noisy data + LOO-CV can lead to unexpected information leakage even with valid train-test splits.",
-      "tags": ["mini-project", "python", "ML"]
-    },
-    {
-      "title": "Kullback-Leibler Divergence Visualization",
-      "url": "https://github.com/kalomak/KL_divergence_viz",
-      "description": "Kullback-Leibler Divergence visualization with how much each point contributes to the divergence.",
-      "thumbnail": "thumbnails/viz-kl.png",
-      "tags": ["mini-project", "ML", "python"]
-    },
-    {
-      "title": "Finnish Scrabble Helper",
-      "url": "https://github.com/kalomak/scrabble",
-      "description": "Finds valid Finnish scrabble words for a given set of letters and jokers.",
-      "tags": ["mini-project", "python"]
-    },
-    {
-      "title": "Scrabble Timer",
-      "url": "https://kalomak.github.io/time-scrabble/",
-      "description": "Chess-clock-style timer for scrabble where taking longer reduces your points.",
-      "tags": ["mini-project", "javascript"]
-    },
-    {
-      "title": "convert_pandas_html",
-      "url": "https://github.com/kalomak/convert_pandas_html",
-      "description": "Preserve pandas styling like colors when exporting to HTML. Works with LaTeX tables.",
-      "thumbnail": "thumbnails/convert-pandas-html.png",
-      "tags": ["mini-project", "python"]
-    },
-    {
-      "title": "Bayesian 3-Point Field Goal Analysis",
-      "url": "https://github.com/kalomak/bayesian-3pt-field-goal/blob/main/BDA_Project_Final.pdf",
-      "description": "Predicting how the percentage of 3-point field goals out of all attempted field goals affects total points scored in an NBA game, using Stan: Software for Bayesian Data Analysis.",
-      "thumbnail": "thumbnails/bayesian-3pfg.png",
-      "tags": ["mini-project", "R", "stats"]
-    },
-    {
-      "title": "Junction 2019",
-      "url": "https://github.com/NiklasValuri/junction2019",
-      "description": "Hackathon project for managing construction sites.",
-      "tags": ["mini-project", "javascript"]
-    },
-    {
-      "title": "Evo-Cars",
-      "url": "https://github.com/kalomak/Evo-Cars",
-      "description": "Cars learn to drive to a destination using an evolutionary algorithm.",
-      "thumbnail": "thumbnails/Evo-Cars.png",
-      "tags": ["mini-project", "javascript"]
-    },
-    {
-      "title": "University Course Recommendation System",
-      "url": "https://kalomak.github.io/CourseRS/",
-      "description": "Prototype course recommendation system for university students.",
-      "tags": ["mini-project", "javascript"]
-    },
-    {
-      "title": "Domo Analytics",
-      "url": "https://github.com/kalomak/domo_analytics",
-      "description": "Predicts when you will receive a housing offer from AYY based on queue data.",
-      "tags": ["mini-project", "python"]
-    }
-  ]
+    "items": [
+        {
+            "title": "NEMO: A Database for Emotion Analysis Using Functional Near-Infrared Spectroscopy",
+            "url": "https://doi.org/10.1109/TAFFC.2023.3315971",
+            "subtitle": "IEEE Transactions on Affective Computing | 2024 | Journal article",
+            "date": "2024",
+            "priority": 100,
+            "description": [
+                "Michiel Spapé, Kalle Mäkelä, Tuukka Ruotsalo"
+            ],
+            "tags": [
+                "paper",
+                "neuroimaging",
+                "ML",
+                "python"
+            ],
+            "thumbnail": "thumbnails/nemo.png",
+            "links": {
+                "GitHub": "https://github.com/Cognitive-Computing-Group/NEMO"
+            }
+        },
+        {
+            "title": "mne-bids",
+            "url": "https://github.com/mne-tools/mne-bids/pull/1466",
+            "subtitle": "mne-tools · 1 merged PR",
+            "priority": 100,
+            "description": "Handle channel name mismatches between raw data and BIDS channels.tsv",
+            "links": {
+                "PR #1466": "https://github.com/mne-tools/mne-bids/pull/1466"
+            },
+            "tags": [
+                "contribution",
+                "neuroimaging",
+                "ML",
+                "python"
+            ],
+            "date": "2025-11-04"
+        },
+        {
+            "title": "Machine Learning Approaches to fNIRS-Based Emotion Recognition",
+            "url": "https://aaltodoc.aalto.fi/items/ec4ea4a7-da75-4651-bfa7-7637c8ee2183",
+            "subtitle": "M.Sc. thesis",
+            "priority": 100,
+            "description": "Compares deep learning and classical ML for fNIRS-based emotion recognition, with thorough cross-validation and hyperparameter selection for noisy low-signal data. Supervisor: Stephane Deny. Advisor: Tuukka Ruotsalo.",
+            "thumbnail": "thumbnails/msc-thesis.png",
+            "tags": [
+                "project",
+                "neuroimaging",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Diffusion Planning",
+            "url": "https://github.com/kalomak/diffusion-planning/blob/main/Diffusion-planning-for-grounded-language-learning.pdf",
+            "priority": 100,
+            "description": "Using diffusion models to create plans in RL grid-world environments given the initial state and a natural language instruction, such as 'move the ball to the circle'. Diffusion is much faster than decision-transformers since it's not autoregressive, with slightly worse performance.",
+            "thumbnail": "thumbnails/diffusion-planning.png",
+            "tags": [
+                "project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Crowdsourcing Affective Annotations Via fNIRS-BCI",
+            "url": "https://doi.org/10.1109/TAFFC.2023.3273916",
+            "subtitle": "IEEE Transactions on Affective Computing | 2024-01 | Journal article",
+            "date": "2024-01",
+            "priority": 100,
+            "description": [
+                "Tuukka Ruotsalo, Kalle Mäkelä, Michiel Spapé"
+            ],
+            "tags": [
+                "paper",
+                "neuroimaging",
+                "ML",
+                "python"
+            ],
+            "thumbnail": "thumbnails/crowdsourcing.png"
+        },
+        {
+            "title": "joplin",
+            "url": "https://github.com/laurent22/joplin/pull/14363",
+            "subtitle": "laurent22 · 1 merged PR",
+            "description": "Make mobile editor remember editing mode between sessions.",
+            "links": {
+                "PR #14363": "https://github.com/laurent22/joplin/pull/14363"
+            },
+            "tags": [
+                "contribution",
+                "javascript",
+                "react",
+                "react-native"
+            ],
+            "date": "2026-02-20",
+            "priority": 100
+        },
+        {
+            "title": "mne-python",
+            "url": "https://github.com/mne-tools/mne-python/pulls?q=is:pr+author:kalomak+is:merged",
+            "subtitle": "mne-tools · 5 merged PRs",
+            "priority": 100,
+            "description": "FIX: Correct fNIRS interpolation with reordered picks. ENH:  Allow passing source detector distances to beer lambert law. Fix concatenating epochs cropped after baseline correction. BUG: Fix fNIRS `interpolate_bads` on `Epochs`. ENH: Name offending channels in fNIRS preprocessing warnings",
+            "links": {
+                "PR #13856": "https://github.com/mne-tools/mne-python/pull/13856",
+                "PR #13875": "https://github.com/mne-tools/mne-python/pull/13875",
+                "PR #14188": "https://github.com/mne-tools/mne-python/pull/14188",
+                "PR #14323": "https://github.com/mne-tools/mne-python/pull/14323",
+                "PR #14326": "https://github.com/mne-tools/mne-python/pull/14326"
+            },
+            "tags": [
+                "contribution",
+                "python"
+            ],
+            "date": "2026-09-23"
+        },
+        {
+            "title": "mne-nirs",
+            "url": "https://github.com/mne-tools/mne-nirs/pull/719",
+            "subtitle": "mne-tools · 1 merged PR",
+            "priority": 100,
+            "description": "BUG: Fix windowed quality metrics on Raws with non-fNIRS channels",
+            "links": {
+                "PR #719": "https://github.com/mne-tools/mne-nirs/pull/719"
+            },
+            "tags": [
+                "contribution",
+                "python"
+            ],
+            "date": "2026-09-22"
+        },
+        {
+            "title": "differ.nvim",
+            "url": "https://github.com/undont/differ.nvim/pull/15",
+            "subtitle": "undont · 1 merged PR",
+            "priority": 100,
+            "description": "feat: add goto_hunk fallback option",
+            "links": {
+                "PR #15": "https://github.com/undont/differ.nvim/pull/15"
+            },
+            "tags": [
+                "contribution",
+                "lua"
+            ],
+            "date": "2026-07-05"
+        },
+        {
+            "title": "paper-search-mcp",
+            "url": "https://github.com/openags/paper-search-mcp/pull/79",
+            "subtitle": "openags · 1 merged PR",
+            "priority": 100,
+            "description": "Support OpenAlex search filters",
+            "links": {
+                "PR #79": "https://github.com/openags/paper-search-mcp/pull/79"
+            },
+            "tags": [
+                "contribution",
+                "python"
+            ],
+            "date": "2026-09-21"
+        },
+        {
+            "title": "Affective Relevance: Inferring Emotional Responses via fNIRS Neuroimaging",
+            "url": "https://doi.org/10.1145/3539618.3591946",
+            "subtitle": "2023-07-19 | Conference paper",
+            "date": "2023-07-19",
+            "priority": 100,
+            "description": [
+                "Tuukka Ruotsalo, Kalle Mäkelä, Michiel M. Spapé, Luis A. Leiva"
+            ],
+            "thumbnail": "thumbnails/affective-relevance.png",
+            "tags": [
+                "paper",
+                "neuroimaging",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Feeling Positive? Predicting Emotional Image Similarity from Brain Signals",
+            "url": "https://doi.org/10.1145/3581783.3613442",
+            "subtitle": "2023-10-26 | Conference paper",
+            "date": "2023-10-26",
+            "priority": 100,
+            "description": [
+                "Tuukka Ruotsalo, Kalle Mäkelä, Michiel M. Spapé, Luis A. Leiva"
+            ],
+            "thumbnail": "thumbnails/feeling-positive.png",
+            "tags": [
+                "paper",
+                "neuroimaging",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "fastfnirs",
+            "url": "https://github.com/kalomak/fastfnirs",
+            "priority": 50,
+            "description": "Very high-level package for parsing, preprocessing, visualizing and classifying fNIRS data.",
+            "thumbnail": "thumbnails/fastfnirs.png",
+            "tags": [
+                "mini-project",
+                "neuroimaging",
+                "python"
+            ]
+        },
+        {
+            "title": "Perception loss VAE",
+            "url": "https://github.com/kalomak/vae_img/tree/perception-loss",
+            "priority": 50,
+            "description": "Large scale image VAE with reconstruction and perception loss.",
+            "tags": [
+                "mini-project",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Causal Reasoning in Reinforcement Learning",
+            "url": "https://github.com/kalomak/causal-rl",
+            "priority": 100,
+            "description": "B.Sc. thesis project on using causal reasoning to improve reinforcement learning methods. Mostly theoretical work on multi-armed bandits.",
+            "thumbnail": "thumbnails/causal-rl.png",
+            "tags": [
+                "project",
+                "RL",
+                "ML"
+            ]
+        },
+        {
+            "title": "More Informative Group Relative Advantage Losses",
+            "url": "https://github.com/kalomak/grpo",
+            "priority": 50,
+            "description": "Research on improving Group Relative Policy Optimization (GRPO) by extracting more value from the reward distribution across multiple policy runs. Experiments compare performance to GRPO and PPO in simple environments, showing promising proof-of-concept results.",
+            "tags": [
+                "mini-project",
+                "RL",
+                "python"
+            ]
+        },
+        {
+            "title": "Feedbacker-Forum",
+            "url": "https://github.com/ktk-2005/Feedbacker-Forum",
+            "priority": 100,
+            "description": "Feedbacker-Forum deploys (almost) any web application via docker, while injecting an interactive interface on top of the application for collecting feedback from designers. Support selecting DOM elements, creating quizzes, fast css modifications etc.",
+            "thumbnail": "thumbnails/feedbacker-forum.png",
+            "tags": [
+                "project",
+                "javascript"
+            ]
+        },
+        {
+            "title": "Suika Game RL Agent",
+            "url": "https://github.com/kalomak/suika",
+            "priority": 50,
+            "description": "Reinforcement learning agent that learns to play Suika Game.",
+            "thumbnail": "thumbnails/suika.mp4",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "GNN Sudoku solver",
+            "url": "https://github.com/kalomak/gnn-sudoku",
+            "priority": 50,
+            "description": "A Sudoku solver implemented using a Graph Neural Network based on Recurrent Relational Networks (Palm et al., 2018).",
+            "thumbnail": "thumbnails/gnn-sudoku.png",
+            "tags": [
+                "mini-project",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Recurrent Visual Attention",
+            "url": "https://github.com/kalomak/recurrent-visual-attention",
+            "priority": 50,
+            "description": "Modified recurrent visual attention model using scattered MNIST, multiple patches at different resolutions, PyTorch Lightning, and a decaying exploration reward for diverse glimpses.",
+            "thumbnail": "thumbnails/recurrent-visal-attention.png",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "unogs",
+            "url": "https://github.com/kalomak/unogs",
+            "priority": 50,
+            "description": "Browser extension for unogs.com that adds watched titles tracking and watchlist functionality",
+            "thumbnail": "thumbnails/unogs.mp4",
+            "tags": [
+                "mini-project",
+                "javascript",
+                "browser-extension"
+            ]
+        },
+        {
+            "title": "jopvim",
+            "url": "https://github.com/kalomak/jopvim",
+            "priority": 50,
+            "description": "Joplin plugin for nvim with basic CRUD operations + automatic quick-note categorization and tagging via ollama text embedding + KNN.",
+            "thumbnail": "thumbnails/jopvim.mp4",
+            "tags": [
+                "mini-project",
+                "lua"
+            ]
+        },
+        {
+            "title": "Joplin Text Server",
+            "url": "https://github.com/kalomak/joplin-text-server/",
+            "priority": 50,
+            "description": "A Flask-based REST API server for intelligent note classification and similarity search in Joplin. Uses ollama embeddings and a KNN to automatically categorize notes and find similar content.",
+            "tags": [
+                "mini-project",
+                "python"
+            ]
+        },
+        {
+            "title": "SharedDepthwiseConv",
+            "url": "https://github.com/kalomak/shared-weight-cnn/",
+            "priority": 50,
+            "description": "Depthwise convolution layer that applies the same filters independently to all channels.",
+            "tags": [
+                "mini-project",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Nested Cross-Val-Test for Scikit-learn & PyTorch Lightning",
+            "url": "https://github.com/kalomak/nestedCVT",
+            "priority": 50,
+            "description": "Performs nested cross-val-test evaluation for any Scikit-learn or PyTorch Lightning model.",
+            "thumbnail": "thumbnails/nested-cvt.jpg",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML"
+            ]
+        },
+        {
+            "title": "subsampling_significance_tests",
+            "url": "https://github.com/kalomak/subsampling_significance_tests",
+            "priority": 50,
+            "description": "Implementation and analysis of statistical tests for comparing the performance of machine learning models using resampling methods, such as repeated cross-validation.",
+            "thumbnail": "thumbnails/subsampling-tests.png",
+            "tags": [
+                "mini-project",
+                "ML",
+                "python",
+                "stats"
+            ]
+        },
+        {
+            "title": "Custom CV",
+            "url": "https://github.com/kalomak/customCV",
+            "priority": 50,
+            "description": "Additional cross-validation iterators for scikit-learn. Useful for group CV that require a lot of folds and repetitions due to high variance in validation and test scores (usually due to small dataset size).",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML"
+            ]
+        },
+        {
+            "title": "SKUtils",
+            "url": "https://github.com/kalomak/SKUtils",
+            "priority": 50,
+            "description": "Additional scikit-learn utilities. Includes e.g. StandardScalerND, which extends scikit-learn StandardScaler to work on multi-dimensional data, enabling easy DL model integration with scikit-learn Pipeline.",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML"
+            ]
+        },
+        {
+            "title": "GridSearchEpoch",
+            "url": "https://github.com/kalomak/GridSearchEpoch",
+            "priority": 50,
+            "description": "GridSearchEpochCV works like scikit-learn GridSearchCV but treats epoch as an implicit hyperparameter, so epoch selection is optimized during grid search without refitting for each epoch value.",
+            "thumbnail": "thumbnails/moons_cv_scores.png",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML"
+            ]
+        },
+        {
+            "title": "MTS to MP4 Converter",
+            "url": "https://github.com/kalomak/MTS2MP4",
+            "priority": 50,
+            "description": "Automatic bulk MTS to MP4 Converter.",
+            "tags": [
+                "mini-project",
+                "shell"
+            ]
+        },
+        {
+            "title": "Ensembling from CV folds",
+            "url": "https://github.com/kalomak/Ensembling-from-CV-folds",
+            "priority": 50,
+            "description": "Instead of refitting on entire train set after cross-validation, we use the already fitted models as an ensemble for test time prediction.",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML"
+            ]
+        },
+        {
+            "title": "Multi-output Training",
+            "url": "https://github.com/kalomak/multi_output_training",
+            "priority": 50,
+            "description": "Generate multiple unique outputs per sample via dropout, compute loss for each, and average. Tests whether this is more sample-efficient than standard single-output training.",
+            "tags": [
+                "mini-project",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Mixup Implementation and Visualization",
+            "url": "https://github.com/kalomak/mixup",
+            "priority": 50,
+            "description": "Implementation and visualization of the Mixup data augmentation technique.",
+            "thumbnail": "thumbnails/mixup.png",
+            "tags": [
+                "mini-project",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Contrastive learning embedding classification experiment",
+            "url": "https://github.com/kalomak/mnist_contrastive",
+            "priority": 50,
+            "description": "A contrastive learning experiment using triplet loss to learn embeddings from MNIST data, t-SNE visualization and embedding classification with classic ML methods.",
+            "thumbnail": "thumbnails/mnist-contrastive.png",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML"
+            ]
+        },
+        {
+            "title": "REINFORCE vs PPO from Scratch",
+            "url": "https://github.com/kalomak/REINFORCE_vs_PPO_from_scratch",
+            "priority": 50,
+            "description": "PPO and REINFORCE implementations without RL libraries.",
+            "thumbnail": "thumbnails/reinforce-vs-ppo-scratch.png",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "TD3, PPO, and TD3+BC from Scratch",
+            "url": "https://github.com/kalomak/TD3_BC",
+            "priority": 50,
+            "description": "Implementations of Twin Delayed Deep Deterministic Policy Gradient (TD3), Proximal Policy Optimization (PPO), and TD3 with Behavior Cloning (TD3+BC).",
+            "thumbnail": "thumbnails/td3bc.png",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Iterative Behaviour Cloning",
+            "url": "https://github.com/kalomak/iterative_BC",
+            "priority": 50,
+            "description": "Collect data, filter rollouts based on a condition, train a model on the filtered data, repeat. Funny baseline method for RL experiments that works surprisingly well.",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Behavioral Cloning Experiments",
+            "url": "https://github.com/kalomak/behaviour_cloning",
+            "priority": 50,
+            "description": "Compares pure behavioral cloning (BC), behavioral cloning with critic pretraining (CAC), and PPO baseline on the CarRacing-v3 environment. Includes class activation maps and ablations on frame stacking.",
+            "thumbnail": "thumbnails/bc.png",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Conservative Q-Learning (CQL)",
+            "url": "https://github.com/kalomak/cql",
+            "priority": 50,
+            "description": "Experiments testing how network parameters and state-visit frequency affect conservative Q-values.",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Visualizing RL Loss Functions",
+            "url": "https://github.com/kalomak/RL_loss_viz",
+            "priority": 50,
+            "description": "Building visual intuition for complex RL loss functions, e.g. PPO with many variables and clipping.",
+            "thumbnail": "thumbnails/viz-rl-losses.png",
+            "tags": [
+                "mini-project",
+                "RL",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Mobile PDF Reflow Viewer",
+            "url": "https://github.com/kalomak/mobpdf",
+            "priority": 50,
+            "description": "Simple pdf reflow tool for reading PDFs on mobile without acrobat reader.",
+            "tags": [
+                "mini-project",
+                "javascript"
+            ]
+        },
+        {
+            "title": "Subsampling CIs",
+            "url": "https://github.com/kalomak/subsampling-CIs",
+            "priority": 50,
+            "description": "Research on subsampling bootstrap methods for constructing confidence intervals, comparing standard bootstrap with subsampling and MOON (M-out-of-N) bootstrap. Also testing a bias correction method for subsampling.",
+            "thumbnail": "thumbnails/subsampling-cis.png",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML",
+                "stats"
+            ]
+        },
+        {
+            "title": "Classification Bad Examples",
+            "url": "https://github.com/kalomak/classification_bad_examples",
+            "priority": 50,
+            "description": "Shows how small datasets + noisy data + LOO-CV can lead to unexpected information leakage even with valid train-test splits.",
+            "tags": [
+                "mini-project",
+                "python",
+                "ML"
+            ]
+        },
+        {
+            "title": "Kullback-Leibler Divergence Visualization",
+            "url": "https://github.com/kalomak/KL_divergence_viz",
+            "priority": 50,
+            "description": "Kullback-Leibler Divergence visualization with how much each point contributes to the divergence.",
+            "thumbnail": "thumbnails/viz-kl.png",
+            "tags": [
+                "mini-project",
+                "ML",
+                "python"
+            ]
+        },
+        {
+            "title": "Finnish Scrabble Helper",
+            "url": "https://github.com/kalomak/scrabble",
+            "priority": 50,
+            "description": "Finds valid Finnish scrabble words for a given set of letters and jokers.",
+            "tags": [
+                "mini-project",
+                "python"
+            ]
+        },
+        {
+            "title": "Scrabble Timer",
+            "url": "https://kalomak.github.io/time-scrabble/",
+            "priority": 50,
+            "description": "Chess-clock-style timer for scrabble where taking longer reduces your points.",
+            "tags": [
+                "mini-project",
+                "javascript"
+            ]
+        },
+        {
+            "title": "convert_pandas_html",
+            "url": "https://github.com/kalomak/convert_pandas_html",
+            "priority": 50,
+            "description": "Preserve pandas styling like colors when exporting to HTML. Works with LaTeX tables.",
+            "thumbnail": "thumbnails/convert-pandas-html.png",
+            "tags": [
+                "mini-project",
+                "python"
+            ]
+        },
+        {
+            "title": "Bayesian 3-Point Field Goal Analysis",
+            "url": "https://github.com/kalomak/bayesian-3pt-field-goal/blob/main/BDA_Project_Final.pdf",
+            "priority": 50,
+            "description": "Predicting how the percentage of 3-point field goals out of all attempted field goals affects total points scored in an NBA game, using Stan: Software for Bayesian Data Analysis.",
+            "thumbnail": "thumbnails/bayesian-3pfg.png",
+            "tags": [
+                "mini-project",
+                "R",
+                "stats"
+            ]
+        },
+        {
+            "title": "Junction 2019",
+            "url": "https://github.com/NiklasValuri/junction2019",
+            "priority": 50,
+            "description": "Hackathon project for managing construction sites.",
+            "tags": [
+                "mini-project",
+                "javascript"
+            ]
+        },
+        {
+            "title": "Evo-Cars",
+            "url": "https://github.com/kalomak/Evo-Cars",
+            "priority": 50,
+            "description": "Cars learn to drive to a destination using an evolutionary algorithm.",
+            "thumbnail": "thumbnails/Evo-Cars.png",
+            "tags": [
+                "mini-project",
+                "javascript"
+            ]
+        },
+        {
+            "title": "University Course Recommendation System",
+            "url": "https://kalomak.github.io/CourseRS/",
+            "priority": 50,
+            "description": "Prototype course recommendation system for university students.",
+            "tags": [
+                "mini-project",
+                "javascript"
+            ]
+        },
+        {
+            "title": "Domo Analytics",
+            "url": "https://github.com/kalomak/domo_analytics",
+            "priority": 50,
+            "description": "Predicts when you will receive a housing offer from AYY based on queue data.",
+            "tags": [
+                "mini-project",
+                "python"
+            ]
+        }
+    ]
 }

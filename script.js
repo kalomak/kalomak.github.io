@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   const content = await loadContent();
   if (!content) return;
 
-  allItems = content.items;
+  allItems = sortItems(content.items);
   renderBio(content.bio);
   currentFilters = filtersFromURL();
   setupFilters();
@@ -21,6 +21,15 @@ async function loadContent() {
     console.error("Error loading content:", error);
     return null;
   }
+}
+
+// Highest priority first, then newest date. Undated items go last within a
+// priority and keep their content.json order (Array.sort is stable).
+function sortItems(items) {
+  return [...items].sort(
+    (a, b) =>
+      b.priority - a.priority || (b.date ?? "").localeCompare(a.date ?? ""),
+  );
 }
 
 function filtersFromURL() {
