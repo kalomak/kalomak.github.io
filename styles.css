@@ -403,6 +403,11 @@ section {
     color: #E46876;
 }
 
+.tag-LLM {
+    border-color: #D27E99;
+    color: #D27E99;
+}
+
 .tag-RL {
     border-color: #957FB8;
     color: #957FB8;
