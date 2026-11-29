@@ -8,7 +8,7 @@
             "title": "fNIRSAtlas: A Large-Scale Benchmark for fNIRS Classification",
             "url": "https://fnirsatlas.github.io/",
             "subtitle": "NeurIPS Datasets and Benchmarks Track | 2026 | Conference paper",
-            "date": "2026",
+            "date": "2026-11",
             "priority": 100,
             "description": [
                 "Kalle Mäkelä, Tuukka Ruotsalo"
@@ -126,7 +126,7 @@
         {
             "title": "mne-python",
             "url": "https://github.com/mne-tools/mne-python/pulls?q=is:pr+author:kalomak+is:merged",
-            "subtitle": "mne-tools · 5 merged PRs",
+            "subtitle": "mne-tools · 9 merged PRs",
             "priority": 100,
             "description": "FIX: Correct fNIRS interpolation with reordered picks. ENH:  Allow passing source detector distances to beer lambert law. Fix concatenating epochs cropped after baseline correction. BUG: Fix fNIRS `interpolate_bads` on `Epochs`. ENH: Name offending channels in fNIRS preprocessing warnings",
             "links": {
@@ -134,28 +134,34 @@
                 "PR #13875": "https://github.com/mne-tools/mne-python/pull/13875",
                 "PR #14188": "https://github.com/mne-tools/mne-python/pull/14188",
                 "PR #14323": "https://github.com/mne-tools/mne-python/pull/14323",
-                "PR #14326": "https://github.com/mne-tools/mne-python/pull/14326"
+                "PR #14326": "https://github.com/mne-tools/mne-python/pull/14326",
+                "PR #14354": "https://github.com/mne-tools/mne-python/pull/14354",
+                "PR #14416": "https://github.com/mne-tools/mne-python/pull/14416",
+                "PR #14560": "https://github.com/mne-tools/mne-python/pull/14560",
+                "PR #14561": "https://github.com/mne-tools/mne-python/pull/14561"
             },
             "tags": [
                 "contribution",
                 "python"
             ],
-            "date": "2026-09-23"
+            "date": "2026-11-18"
         },
         {
             "title": "mne-nirs",
-            "url": "https://github.com/mne-tools/mne-nirs/pull/719",
-            "subtitle": "mne-tools · 1 merged PR",
+            "url": "https://github.com/mne-tools/mne-nirs/pulls?q=is:pr+author:kalomak+is:merged",
+            "subtitle": "mne-tools · 3 merged PRs",
             "priority": 100,
             "description": "BUG: Fix windowed quality metrics on Raws with non-fNIRS channels",
             "links": {
-                "PR #719": "https://github.com/mne-tools/mne-nirs/pull/719"
+                "PR #719": "https://github.com/mne-tools/mne-nirs/pull/719",
+                "PR #727": "https://github.com/mne-tools/mne-nirs/pull/727",
+                "PR #728": "https://github.com/mne-tools/mne-nirs/pull/728"
             },
             "tags": [
                 "contribution",
                 "python"
             ],
-            "date": "2026-09-22"
+            "date": "2026-10-10"
         },
         {
             "title": "differ.nvim",
@@ -174,18 +180,19 @@
         },
         {
             "title": "paper-search-mcp",
-            "url": "https://github.com/openags/paper-search-mcp/pull/79",
-            "subtitle": "openags · 1 merged PR",
+            "url": "https://github.com/openags/paper-search-mcp/pulls?q=is:pr+author:kalomak+is:merged",
+            "subtitle": "openags · 2 merged PRs",
             "priority": 100,
             "description": "Support OpenAlex search filters",
             "links": {
+                "PR #78": "https://github.com/openags/paper-search-mcp/pull/78",
                 "PR #79": "https://github.com/openags/paper-search-mcp/pull/79"
             },
             "tags": [
                 "contribution",
                 "python"
             ],
-            "date": "2026-09-21"
+            "date": "2026-10-02"
         },
         {
             "title": "Affective Relevance: Inferring Emotional Responses via fNIRS Neuroimaging",
