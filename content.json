@@ -50,7 +50,9 @@
             "url": "https://github.com/mne-tools/mne-bids/pull/1466",
             "subtitle": "mne-tools · 1 merged PR",
             "priority": 100,
-            "description": "Handle channel name mismatches between raw data and BIDS channels.tsv",
+            "description": [
+                "Handle channel name mismatches"
+            ],
             "links": {
                 "PR #1466": "https://github.com/mne-tools/mne-bids/pull/1466"
             },
@@ -128,7 +130,11 @@
             "url": "https://github.com/mne-tools/mne-python/pulls?q=is:pr+author:kalomak+is:merged",
             "subtitle": "mne-tools · 9 merged PRs",
             "priority": 100,
-            "description": "FIX: Correct fNIRS interpolation with reordered picks. ENH:  Allow passing source detector distances to beer lambert law. Fix concatenating epochs cropped after baseline correction. BUG: Fix fNIRS `interpolate_bads` on `Epochs`. ENH: Name offending channels in fNIRS preprocessing warnings",
+            "description": [
+                "MAINT: Unify fNIRS channel name parsing",
+                "BUG: Fix fNIRS optode position lookup confusing e.g. D1 and D13",
+                "BUG: Fix fNIRS `interpolate_bads` with missing channel positions"
+            ],
             "links": {
                 "PR #13856": "https://github.com/mne-tools/mne-python/pull/13856",
                 "PR #13875": "https://github.com/mne-tools/mne-python/pull/13875",
@@ -151,7 +157,11 @@
             "url": "https://github.com/mne-tools/mne-nirs/pulls?q=is:pr+author:kalomak+is:merged",
             "subtitle": "mne-tools · 3 merged PRs",
             "priority": 100,
-            "description": "BUG: Fix windowed quality metrics on Raws with non-fNIRS channels",
+            "description": [
+                "BUG: Fix windowed quality metric annotation onsets on Raws with first_samp > 0",
+                "BUG: Fix short last window in windowed quality metrics",
+                "BUG: Fix windowed quality metrics on Raws with non-fNIRS channels"
+            ],
             "links": {
                 "PR #719": "https://github.com/mne-tools/mne-nirs/pull/719",
                 "PR #727": "https://github.com/mne-tools/mne-nirs/pull/727",
@@ -168,7 +178,9 @@
             "url": "https://github.com/undont/differ.nvim/pull/15",
             "subtitle": "undont · 1 merged PR",
             "priority": 100,
-            "description": "feat: add goto_hunk fallback option",
+            "description": [
+                "feat: add goto_hunk fallback option"
+            ],
             "links": {
                 "PR #15": "https://github.com/undont/differ.nvim/pull/15"
             },
@@ -183,7 +195,10 @@
             "url": "https://github.com/openags/paper-search-mcp/pulls?q=is:pr+author:kalomak+is:merged",
             "subtitle": "openags · 2 merged PRs",
             "priority": 100,
-            "description": "Support OpenAlex search filters",
+            "description": [
+                "Shared API for MCP and CLI tool subcommand",
+                "Support OpenAlex search filters"
+            ],
             "links": {
                 "PR #78": "https://github.com/openags/paper-search-mcp/pull/78",
                 "PR #79": "https://github.com/openags/paper-search-mcp/pull/79"

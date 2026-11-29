@@ -2,8 +2,9 @@
 
 One item per external repo with at least MIN_STARS stars. Repos that already
 have a non-contribution item are skipped. Existing contribution items keep
-their priority, description and tags. Items for repos not found by the search are left
-untouched. Requires an authenticated `gh` CLI.
+their priority and tags. Description is always the titles of the DESC_PRS
+latest PRs. Items for repos not found by the search are left untouched.
+Requires an authenticated `gh` CLI.
 
 Usage: python3 scripts/contributions.py
 """
@@ -16,6 +17,7 @@ from pathlib import Path
 
 USER = "kalomak"
 MIN_STARS = 10
+DESC_PRS = 3
 CONTENT = Path(__file__).parent.parent / "content.json"
 
 
@@ -49,11 +51,11 @@ def make_item(repo, prs, info, old):
         "subtitle": f"{owner} · {n} merged PR{'s' * (n > 1)}",
         "date": max(pr["closedAt"] for pr in prs)[:10],
         "priority": 100,
-        "description": ". ".join(pr["title"] for pr in prs),
+        "description": [pr["title"] for pr in sorted(prs, key=lambda pr: pr["closedAt"], reverse=True)[:DESC_PRS]],
         "links": {f"PR #{pr['number']}": pr["url"] for pr in prs},
         "tags": ["contribution", (info["language"] or "").lower()],
     }
-    keep = {k: old[k] for k in ("priority", "description", "tags") if k in old}
+    keep = {k: old[k] for k in ("priority", "tags") if k in old}
     return {**old, **new, **keep}
 
 

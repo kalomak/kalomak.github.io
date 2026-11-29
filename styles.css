@@ -163,6 +163,21 @@ section {
     line-height: 1.4;
 }
 
+.commit-log {
+    font-size: 0.8rem;
+}
+
+.commit-log > div {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.commit-log > div::before {
+    content: "* ";
+    color: #E6C384;
+}
+
 .work-item-tags {
     display: flex;
     flex-wrap: wrap;

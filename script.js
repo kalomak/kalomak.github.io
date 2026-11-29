@@ -181,10 +181,21 @@ function createWorkItemHTML(item) {
         <div class="work-item-title">${titleLink}</div>
         ${item.subtitle ? `<div class="work-item-subtitle">${escapeHtml(item.subtitle)}</div>` : ""}
         ${links ? `<div class="work-item-links">${links}</div>` : ""}
-        ${item.description ? `<div class="work-item-desc">${escapeHtml(item.description)}</div>` : ""}
+        ${createDescriptionHTML(item)}
         ${closedSourceNote}
         <div class="work-item-tags">${tags}</div>
     </div>`;
+}
+
+// One line per description entry. Contributions render as a commit log.
+function createDescriptionHTML(item) {
+  if (!item.description) return "";
+  const lines = [item.description]
+    .flat()
+    .map((line) => `<div>${escapeHtml(line)}</div>`)
+    .join("");
+  const logClass = item.tags?.includes("contribution") ? " commit-log" : "";
+  return `<div class="work-item-desc${logClass}">${lines}</div>`;
 }
 
 function createThumbnailHTML(thumbnailPath) {
