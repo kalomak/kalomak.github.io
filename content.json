@@ -247,6 +247,29 @@
             ]
         },
         {
+            "title": "termio.nvim",
+            "url": "https://github.com/kalomak/termio.nvim",
+            "date": "2026-11-03",
+            "priority": 50,
+            "description": "Edit the Neovim terminal buffer like any other text buffer with minimal latency. Read/write API + bundled editor. Supports zsh, bash and fish.",
+            "thumbnail": "thumbnails/termio.mp4",
+            "tags": [
+                "mini-project",
+                "lua"
+            ]
+        },
+        {
+            "title": "Pento chess solver",
+            "url": "https://github.com/kalomak/pento-chess",
+            "date": "2026-08-21",
+            "priority": 50,
+            "description": "Fills an 8x8 board with twelve pentominoes and one tetromino. Depth-first search with a minimum-remaining-values heuristic over a ~1.7e28 placement space.",
+            "tags": [
+                "mini-project",
+                "python"
+            ]
+        },
+        {
             "title": "fastfnirs",
             "url": "https://github.com/kalomak/fastfnirs",
             "priority": 50,
