@@ -5,6 +5,27 @@
     },
     "items": [
         {
+            "title": "fNIRSAtlas: A Large-Scale Benchmark for fNIRS Classification",
+            "url": "https://fnirsatlas.github.io/",
+            "subtitle": "NeurIPS Datasets and Benchmarks Track | 2026 | Conference paper",
+            "date": "2026",
+            "priority": 100,
+            "description": [
+                "Kalle Mäkelä, Tuukka Ruotsalo"
+            ],
+            "tags": [
+                "paper",
+                "neuroimaging",
+                "ML",
+                "python"
+            ],
+            "thumbnail": "thumbnails/fnirsatlas.png",
+            "links": {
+                "GitHub": "https://github.com/kalomak/fNIRSAtlas",
+                "arXiv": "https://arxiv.org/abs/2611.10082"
+            }
+        },
+        {
             "title": "NEMO: A Database for Emotion Analysis Using Functional Near-Infrared Spectroscopy",
             "url": "https://doi.org/10.1109/TAFFC.2023.3315971",
             "subtitle": "IEEE Transactions on Affective Computing | 2024 | Journal article",
